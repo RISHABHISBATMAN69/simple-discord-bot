@@ -1,0 +1,14 @@
+{
+  "name": "discord-mod-bot",
+  "version": "1.0.0",
+  "description": "Basic Discord moderation bot with prefix commands",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
